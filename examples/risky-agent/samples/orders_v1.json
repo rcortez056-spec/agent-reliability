@@ -1,0 +1,16 @@
+{
+  "order_id": 1001,
+  "status": "paid",
+  "total": 42,
+  "customer": {
+    "id": 7,
+    "name": "Ada",
+    "email": "ada@example.com",
+    "phone": "555-0100"
+  },
+  "items": [
+    {"sku": "A-1", "qty": 2, "price": 10},
+    {"sku": "B-2", "qty": 1, "price": 22, "gift": true}
+  ],
+  "shipping": {"method": "ground", "days": 3}
+}

@@ -1,0 +1,95 @@
+name: Agent Reliability Gate
+description: Pre-deploy checks for AI agent repos. Scans MCP configs, secrets, env vars, schemas, logs and retry loops, and fails the build on real problems.
+author: Ramon Cortez
+branding:
+  icon: shield
+  color: blue
+
+inputs:
+  path:
+    description: Folder to scan, relative to the repo root.
+    default: "."
+  config:
+    description: Config file. Default is .agent-reliability.json inside the scanned folder, if it exists.
+    default: ""
+  fail-on:
+    description: Lowest severity that fails the build (low, medium, high or never). Default medium.
+    default: ""
+  only:
+    description: Comma-separated checks to run (config, env, secrets, schema, logs, retry).
+    default: ""
+  skip:
+    description: Comma-separated checks to skip.
+    default: ""
+  comment:
+    description: Post or update one comment on the pull request with the report. Needs `pull-requests write` permission.
+    default: "false"
+  html-report:
+    description: Where to write the HTML report, so a later step can upload it as an artifact. Empty to skip.
+    default: "agent-reliability-report.html"
+
+outputs:
+  passed:
+    description: "true if the gate passed"
+    value: ${{ steps.scan.outputs.passed }}
+
+runs:
+  using: composite
+  steps:
+    - name: Scan
+      id: scan
+      shell: bash
+      env:
+        INPUT_PATH: ${{ inputs.path }}
+        INPUT_CONFIG: ${{ inputs.config }}
+        INPUT_FAIL_ON: ${{ inputs.fail-on }}
+        INPUT_ONLY: ${{ inputs.only }}
+        INPUT_SKIP: ${{ inputs.skip }}
+        INPUT_HTML: ${{ inputs.html-report }}
+      run: |
+        if ! python3 -c 'import sys; sys.exit(0 if sys.version_info >= (3, 11) else 1)'; then
+          echo "::error::agent-reliability needs Python 3.11 or newer on the runner (found $(python3 --version 2>&1))."
+          exit 2
+        fi
+        args=(scan "$INPUT_PATH" --markdown "$RUNNER_TEMP/agent-reliability.md")
+        [ -n "$INPUT_CONFIG" ] && args+=(--config "$INPUT_CONFIG")
+        [ -n "$INPUT_FAIL_ON" ] && args+=(--fail-on "$INPUT_FAIL_ON")
+        [ -n "$INPUT_ONLY" ] && args+=(--only "$INPUT_ONLY")
+        [ -n "$INPUT_SKIP" ] && args+=(--skip "$INPUT_SKIP")
+        [ -n "$INPUT_HTML" ] && args+=(--html "$INPUT_HTML")
+        set +e
+        PYTHONPATH="$GITHUB_ACTION_PATH" python3 -m agent_reliability "${args[@]}"
+        code=$?
+        set -e
+        if [ -f "$RUNNER_TEMP/agent-reliability.md" ]; then
+          cat "$RUNNER_TEMP/agent-reliability.md" >> "$GITHUB_STEP_SUMMARY"
+        fi
+        echo "exit_code=$code" >> "$GITHUB_OUTPUT"
+        if [ "$code" = "0" ]; then echo "passed=true" >> "$GITHUB_OUTPUT"; else echo "passed=false" >> "$GITHUB_OUTPUT"; fi
+
+    - name: Comment on the pull request
+      if: ${{ inputs.comment == 'true' && github.event_name == 'pull_request' && always() }}
+      shell: bash
+      env:
+        GH_TOKEN: ${{ github.token }}
+        REPO: ${{ github.repository }}
+        PR_NUMBER: ${{ github.event.pull_request.number }}
+      run: |
+        file="$RUNNER_TEMP/agent-reliability.md"
+        [ -f "$file" ] || exit 0
+        existing=$(gh api "repos/$REPO/issues/$PR_NUMBER/comments" --paginate \
+          --jq '.[] | select(.body | contains("<!-- agent-reliability -->")) | .id' 2>/dev/null | head -n 1 || true)
+        if [ -n "$existing" ]; then
+          gh api -X PATCH "repos/$REPO/issues/comments/$existing" -F body=@"$file" >/dev/null \
+            || echo "::warning::Could not update the pull request comment (forks and read-only tokens cannot comment)."
+        else
+          gh pr comment "$PR_NUMBER" --repo "$REPO" --body-file "$file" >/dev/null \
+            || echo "::warning::Could not post the pull request comment (forks and read-only tokens cannot comment)."
+        fi
+
+    - name: Fail the build if the gate failed
+      if: ${{ steps.scan.outputs.exit_code != '0' }}
+      shell: bash
+      env:
+        CODE: ${{ steps.scan.outputs.exit_code }}
+      run: exit "${CODE:-1}"

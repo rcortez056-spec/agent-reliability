@@ -1,0 +1,4 @@
+{
+  "fail_on": "medium",
+  "ignore_paths": ["examples/*", "tests/*"]
+}
