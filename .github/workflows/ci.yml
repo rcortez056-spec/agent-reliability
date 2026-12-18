@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Unit tests
+        run: python -m unittest discover -s tests -t . -v
+      - name: Install and run the command
+        run: |
+          pip install .
+          agent-reliability checks
+      - name: The risky example must fail, the clean one must pass
+        run: |
+          set +e
+          agent-reliability scan examples/risky-agent > /dev/null
+          [ $? -eq 1 ] || { echo "risky example should exit 1"; exit 1; }
+          agent-reliability scan examples/clean-agent
+          [ $? -eq 0 ] || { echo "clean example should exit 0"; exit 1; }
+
+  gate:
+    name: Gate (this repo, using the Action)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./
+        with:
+          comment: "true"

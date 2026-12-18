@@ -1,0 +1,13 @@
+{
+  "fail_on": "medium",
+  "schemas": [
+    {
+      "old": "samples/orders_v1.json",
+      "new": "samples/orders_v2_ok.json"
+    }
+  ],
+  "logs": [
+    "logs/agent.log"
+  ],
+  "log_year": 2026
+}

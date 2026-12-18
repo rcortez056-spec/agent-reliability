@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-reliability"
+version = "0.1.0"
+description = "A pre-deploy gate for AI agent repos: six static checks, one report."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Ramon Cortez" }]
+keywords = ["ai-agents", "mcp", "ci", "static-analysis", "reliability"]
+
+[project.scripts]
+agent-reliability = "agent_reliability.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["agent_reliability*"]

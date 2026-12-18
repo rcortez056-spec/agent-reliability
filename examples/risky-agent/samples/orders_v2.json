@@ -1,0 +1,17 @@
+{
+  "order_id": "ord_1002",
+  "status": "paid",
+  "total": 41.5,
+  "currency": "USD",
+  "customer": {
+    "id": 8,
+    "name": "Grace",
+    "email": "grace@example.com",
+    "loyalty": {"tier": "gold", "points": 120}
+  },
+  "items": [
+    {"sku": "A-1", "qty": 2, "price": 10.25},
+    {"sku": "C-3", "qty": 1, "price": 21, "discount": 0.5}
+  ],
+  "shipping": {"method": "air", "days": null}
+}

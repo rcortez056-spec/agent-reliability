@@ -1,0 +1,1000 @@
+2026-12-12 09:00:04 INFO agent step ok tool=search latency=217ms
+2026-12-12 09:00:06 INFO agent step ok tool=search latency=173ms
+2026-12-12 09:00:09 INFO agent step ok tool=search latency=181ms
+2026-12-12 09:00:37 INFO agent step ok tool=search latency=94ms
+2026-12-12 09:00:41 INFO agent step ok tool=search latency=92ms
+2026-12-12 09:01:02 INFO agent step ok tool=search latency=102ms
+2026-12-12 09:01:04 INFO agent step ok tool=search latency=141ms
+2026-12-12 09:01:05 INFO agent step ok tool=search latency=221ms
+2026-12-12 09:01:27 INFO agent step ok tool=search latency=187ms
+2026-12-12 09:02:14 INFO agent step ok tool=search latency=240ms
+2026-12-12 09:02:36 INFO agent step ok tool=search latency=229ms
+2026-12-12 09:02:37 INFO agent step ok tool=search latency=95ms
+2026-12-12 09:03:02 INFO agent step ok tool=search latency=222ms
+2026-12-12 09:03:09 INFO agent step ok tool=search latency=218ms
+2026-12-12 09:03:18 INFO agent step ok tool=search latency=187ms
+2026-12-12 09:03:54 INFO agent step ok tool=search latency=114ms
+2026-12-12 09:04:06 INFO agent step ok tool=search latency=228ms
+2026-12-12 09:04:23 INFO agent step ok tool=search latency=104ms
+2026-12-12 09:04:35 INFO agent step ok tool=search latency=126ms
+2026-12-12 09:04:35 INFO agent step ok tool=search latency=96ms
+2026-12-12 09:04:36 INFO agent step ok tool=search latency=128ms
+2026-12-12 09:05:27 INFO agent step ok tool=search latency=160ms
+2026-12-12 09:05:29 INFO agent step ok tool=search latency=229ms
+2026-12-12 09:05:31 INFO agent step ok tool=search latency=216ms
+2026-12-12 09:05:59 INFO agent step ok tool=search latency=196ms
+2026-12-12 09:06:05 INFO agent step ok tool=search latency=227ms
+2026-12-12 09:06:19 INFO agent step ok tool=search latency=214ms
+2026-12-12 09:06:44 INFO agent step ok tool=search latency=142ms
+2026-12-12 09:06:50 INFO agent step ok tool=search latency=126ms
+2026-12-12 09:07:04 INFO agent step ok tool=search latency=110ms
+2026-12-12 09:07:10 INFO agent step ok tool=search latency=167ms
+2026-12-12 09:07:18 INFO agent step ok tool=search latency=235ms
+2026-12-12 09:07:32 INFO agent step ok tool=search latency=187ms
+2026-12-12 09:07:46 INFO agent step ok tool=search latency=194ms
+2026-12-12 09:08:21 INFO agent step ok tool=search latency=169ms
+2026-12-12 09:08:26 INFO agent step ok tool=search latency=90ms
+2026-12-12 09:08:36 INFO agent step ok tool=search latency=160ms
+2026-12-12 09:08:38 INFO agent step ok tool=search latency=207ms
+2026-12-12 09:08:42 INFO agent step ok tool=search latency=99ms
+2026-12-12 09:08:48 INFO agent step ok tool=search latency=222ms
+2026-12-12 09:09:03 INFO agent step ok tool=search latency=159ms
+2026-12-12 09:09:04 INFO agent step ok tool=search latency=103ms
+2026-12-12 09:09:17 INFO agent step ok tool=search latency=201ms
+2026-12-12 09:09:41 INFO agent step ok tool=search latency=227ms
+2026-12-12 09:09:43 INFO agent step ok tool=search latency=194ms
+2026-12-12 09:09:44 INFO agent step ok tool=search latency=96ms
+2026-12-12 09:10:01 INFO agent step ok tool=search latency=198ms
+2026-12-12 09:10:13 INFO agent step ok tool=search latency=153ms
+2026-12-12 09:10:22 INFO agent step ok tool=search latency=123ms
+2026-12-12 09:10:31 INFO agent step ok tool=search latency=95ms
+2026-12-12 09:10:39 INFO agent step ok tool=search latency=109ms
+2026-12-12 09:10:56 INFO agent step ok tool=search latency=168ms
+2026-12-12 09:11:05 INFO agent step ok tool=search latency=122ms
+2026-12-12 09:11:25 INFO agent step ok tool=search latency=180ms
+2026-12-12 09:11:28 INFO agent step ok tool=search latency=182ms
+2026-12-12 09:11:58 INFO agent step ok tool=search latency=207ms
+2026-12-12 09:12:17 INFO agent step ok tool=search latency=186ms
+2026-12-12 09:12:22 INFO agent step ok tool=search latency=177ms
+2026-12-12 09:12:52 INFO agent step ok tool=search latency=190ms
+2026-12-12 09:12:55 INFO agent step ok tool=search latency=220ms
+2026-12-12 09:13:00 INFO agent step ok tool=search latency=204ms
+2026-12-12 09:13:05 INFO agent step ok tool=search latency=125ms
+2026-12-12 09:13:09 INFO agent step ok tool=search latency=139ms
+2026-12-12 09:13:42 INFO agent step ok tool=search latency=139ms
+2026-12-12 09:14:00 INFO agent step ok tool=search latency=117ms
+2026-12-12 09:14:16 INFO agent step ok tool=search latency=152ms
+2026-12-12 09:14:23 INFO agent step ok tool=search latency=236ms
+2026-12-12 09:14:26 INFO agent step ok tool=search latency=216ms
+2026-12-12 09:15:25 INFO agent step ok tool=search latency=181ms
+2026-12-12 09:15:29 INFO agent step ok tool=search latency=223ms
+2026-12-12 09:15:39 INFO agent step ok tool=search latency=93ms
+2026-12-12 09:15:44 INFO agent step ok tool=search latency=211ms
+2026-12-12 09:16:03 INFO agent step ok tool=search latency=128ms
+2026-12-12 09:16:04 INFO agent step ok tool=search latency=133ms
+2026-12-12 09:16:30 INFO agent step ok tool=search latency=182ms
+2026-12-12 09:17:00 INFO agent step ok tool=search latency=225ms
+2026-12-12 09:17:03 INFO agent step ok tool=search latency=106ms
+2026-12-12 09:17:21 INFO agent step ok tool=search latency=233ms
+2026-12-12 09:18:01 INFO agent step ok tool=search latency=98ms
+2026-12-12 09:18:23 INFO agent step ok tool=search latency=237ms
+2026-12-12 09:18:55 INFO agent step ok tool=search latency=133ms
+2026-12-12 09:19:07 INFO agent step ok tool=search latency=109ms
+2026-12-12 09:19:22 INFO agent step ok tool=search latency=234ms
+2026-12-12 09:19:23 INFO agent step ok tool=search latency=201ms
+2026-12-12 09:19:40 INFO agent step ok tool=search latency=144ms
+2026-12-12 09:20:09 INFO agent step ok tool=search latency=106ms
+2026-12-12 09:20:19 INFO agent step ok tool=search latency=101ms
+2026-12-12 09:20:30 INFO agent step ok tool=search latency=121ms
+2026-12-12 09:20:30 INFO agent step ok tool=search latency=203ms
+2026-12-12 09:20:47 INFO agent step ok tool=search latency=147ms
+2026-12-12 09:20:47 INFO agent step ok tool=search latency=167ms
+2026-12-12 09:21:09 INFO agent step ok tool=search latency=219ms
+2026-12-12 09:21:33 INFO agent step ok tool=search latency=172ms
+2026-12-12 09:21:48 INFO agent step ok tool=search latency=215ms
+2026-12-12 09:21:58 INFO agent step ok tool=search latency=86ms
+2026-12-12 09:22:33 INFO agent step ok tool=search latency=173ms
+2026-12-12 09:22:44 INFO agent step ok tool=search latency=146ms
+2026-12-12 09:22:58 INFO agent step ok tool=search latency=122ms
+2026-12-12 09:23:21 INFO agent step ok tool=search latency=137ms
+2026-12-12 09:23:34 INFO agent step ok tool=search latency=218ms
+2026-12-12 09:23:39 INFO agent step ok tool=search latency=129ms
+2026-12-12 09:23:49 INFO agent step ok tool=search latency=208ms
+2026-12-12 09:24:01 INFO agent step ok tool=search latency=151ms
+2026-12-12 09:24:12 INFO agent step ok tool=search latency=212ms
+2026-12-12 09:24:30 INFO agent step ok tool=search latency=146ms
+2026-12-12 09:24:31 INFO agent step ok tool=search latency=171ms
+2026-12-12 09:24:46 INFO agent step ok tool=search latency=87ms
+2026-12-12 09:24:47 INFO agent step ok tool=search latency=138ms
+2026-12-12 09:25:12 INFO agent step ok tool=search latency=166ms
+2026-12-12 09:25:14 INFO agent step ok tool=search latency=106ms
+2026-12-12 09:25:14 INFO agent step ok tool=search latency=200ms
+2026-12-12 09:25:23 INFO agent step ok tool=search latency=100ms
+2026-12-12 09:25:28 INFO agent step ok tool=search latency=169ms
+2026-12-12 09:26:30 INFO agent step ok tool=search latency=168ms
+2026-12-12 09:26:51 INFO agent step ok tool=search latency=101ms
+2026-12-12 09:26:53 INFO agent step ok tool=search latency=110ms
+2026-12-12 09:27:05 INFO agent step ok tool=search latency=181ms
+2026-12-12 09:27:27 INFO agent step ok tool=search latency=165ms
+2026-12-12 09:27:29 INFO agent step ok tool=search latency=182ms
+2026-12-12 09:27:30 INFO agent step ok tool=search latency=125ms
+2026-12-12 09:28:01 INFO agent step ok tool=search latency=118ms
+2026-12-12 09:28:10 INFO agent step ok tool=search latency=112ms
+2026-12-12 09:28:46 INFO agent step ok tool=search latency=120ms
+2026-12-12 09:29:01 INFO agent step ok tool=search latency=83ms
+2026-12-12 09:29:09 INFO agent step ok tool=search latency=220ms
+2026-12-12 09:29:30 INFO agent step ok tool=search latency=169ms
+2026-12-12 09:29:35 INFO agent step ok tool=search latency=113ms
+2026-12-12 09:29:39 INFO agent step ok tool=search latency=232ms
+2026-12-12 09:29:51 INFO agent step ok tool=search latency=117ms
+2026-12-12 09:30:27 INFO agent step ok tool=search latency=129ms
+2026-12-12 09:30:30 ERROR upstream returned 503 tool=search
+2026-12-12 09:30:33 INFO agent step ok tool=search latency=115ms
+2026-12-12 09:30:52 INFO agent step ok tool=search latency=134ms
+2026-12-12 09:31:15 INFO agent step ok tool=search latency=230ms
+2026-12-12 09:31:18 INFO agent step ok tool=search latency=208ms
+2026-12-12 09:31:20 INFO agent step ok tool=search latency=146ms
+2026-12-12 09:31:34 INFO agent step ok tool=search latency=187ms
+2026-12-12 09:32:42 INFO agent step ok tool=search latency=229ms
+2026-12-12 09:32:57 INFO agent step ok tool=search latency=197ms
+2026-12-12 09:32:58 INFO agent step ok tool=search latency=170ms
+2026-12-12 09:33:08 INFO agent step ok tool=search latency=216ms
+2026-12-12 09:33:09 INFO agent step ok tool=search latency=214ms
+2026-12-12 09:33:32 INFO agent step ok tool=search latency=84ms
+2026-12-12 09:33:49 INFO agent step ok tool=search latency=126ms
+2026-12-12 09:33:52 INFO agent step ok tool=search latency=208ms
+2026-12-12 09:33:55 INFO agent step ok tool=search latency=192ms
+2026-12-12 09:34:11 INFO agent step ok tool=search latency=116ms
+2026-12-12 09:34:30 INFO agent step ok tool=search latency=238ms
+2026-12-12 09:34:35 INFO agent step ok tool=search latency=95ms
+2026-12-12 09:34:46 INFO agent step ok tool=search latency=110ms
+2026-12-12 09:35:02 INFO agent step ok tool=search latency=105ms
+2026-12-12 09:35:03 INFO agent step ok tool=search latency=143ms
+2026-12-12 09:35:12 INFO agent step ok tool=search latency=150ms
+2026-12-12 09:35:32 INFO agent step ok tool=search latency=195ms
+2026-12-12 09:35:50 INFO agent step ok tool=search latency=107ms
+2026-12-12 09:35:56 INFO agent step ok tool=search latency=223ms
+2026-12-12 09:36:28 INFO agent step ok tool=search latency=163ms
+2026-12-12 09:36:38 INFO agent step ok tool=search latency=211ms
+2026-12-12 09:36:39 INFO agent step ok tool=search latency=209ms
+2026-12-12 09:37:28 INFO agent step ok tool=search latency=210ms
+2026-12-12 09:37:32 INFO agent step ok tool=search latency=143ms
+2026-12-12 09:37:34 INFO agent step ok tool=search latency=202ms
+2026-12-12 09:37:44 INFO agent step ok tool=search latency=213ms
+2026-12-12 09:37:56 INFO agent step ok tool=search latency=146ms
+2026-12-12 09:38:07 INFO agent step ok tool=search latency=180ms
+2026-12-12 09:38:08 INFO agent step ok tool=search latency=186ms
+2026-12-12 09:38:28 INFO agent step ok tool=search latency=160ms
+2026-12-12 09:38:30 ERROR upstream returned 503 tool=search
+2026-12-12 09:38:53 INFO agent step ok tool=search latency=194ms
+2026-12-12 09:39:13 INFO agent step ok tool=search latency=157ms
+2026-12-12 09:39:27 INFO agent step ok tool=search latency=98ms
+2026-12-12 09:39:50 INFO agent step ok tool=search latency=111ms
+2026-12-12 09:39:57 INFO agent step ok tool=search latency=119ms
+2026-12-12 09:40:09 INFO agent step ok tool=search latency=144ms
+2026-12-12 09:40:25 INFO agent step ok tool=search latency=204ms
+2026-12-12 09:40:29 INFO agent step ok tool=search latency=136ms
+2026-12-12 09:40:47 INFO agent step ok tool=search latency=104ms
+2026-12-12 09:40:56 INFO agent step ok tool=search latency=115ms
+2026-12-12 09:41:10 INFO agent step ok tool=search latency=190ms
+2026-12-12 09:41:12 INFO agent step ok tool=search latency=171ms
+2026-12-12 09:41:21 INFO agent step ok tool=search latency=187ms
+2026-12-12 09:41:32 INFO agent step ok tool=search latency=183ms
+2026-12-12 09:42:01 INFO agent step ok tool=search latency=166ms
+2026-12-12 09:42:24 INFO agent step ok tool=search latency=164ms
+2026-12-12 09:42:28 INFO agent step ok tool=search latency=84ms
+2026-12-12 09:42:33 INFO agent step ok tool=search latency=239ms
+2026-12-12 09:42:35 INFO agent step ok tool=search latency=197ms
+2026-12-12 09:43:05 INFO agent step ok tool=search latency=147ms
+2026-12-12 09:43:07 INFO agent step ok tool=search latency=138ms
+2026-12-12 09:43:56 INFO agent step ok tool=search latency=106ms
+2026-12-12 09:44:17 INFO agent step ok tool=search latency=113ms
+2026-12-12 09:44:25 INFO agent step ok tool=search latency=118ms
+2026-12-12 09:44:52 INFO agent step ok tool=search latency=188ms
+2026-12-12 09:44:54 INFO agent step ok tool=search latency=146ms
+2026-12-12 09:45:03 INFO agent step ok tool=search latency=126ms
+2026-12-12 09:45:05 INFO agent step ok tool=search latency=151ms
+2026-12-12 09:45:17 INFO agent step ok tool=search latency=84ms
+2026-12-12 09:45:27 INFO agent step ok tool=search latency=98ms
+2026-12-12 09:45:40 INFO agent step ok tool=search latency=102ms
+2026-12-12 09:45:44 INFO agent step ok tool=search latency=163ms
+2026-12-12 09:46:04 INFO agent step ok tool=search latency=147ms
+2026-12-12 09:46:38 INFO agent step ok tool=search latency=136ms
+2026-12-12 09:46:55 INFO agent step ok tool=search latency=111ms
+2026-12-12 09:47:02 INFO agent step ok tool=search latency=214ms
+2026-12-12 09:47:35 INFO agent step ok tool=search latency=186ms
+2026-12-12 09:47:39 INFO agent step ok tool=search latency=113ms
+2026-12-12 09:47:45 INFO agent step ok tool=search latency=141ms
+2026-12-12 09:47:59 INFO agent step ok tool=search latency=148ms
+2026-12-12 09:48:11 INFO agent step ok tool=search latency=131ms
+2026-12-12 09:48:16 INFO agent step ok tool=search latency=92ms
+2026-12-12 09:48:40 INFO agent step ok tool=search latency=158ms
+2026-12-12 09:48:59 INFO agent step ok tool=search latency=159ms
+2026-12-12 09:49:17 INFO agent step ok tool=search latency=168ms
+2026-12-12 09:49:18 INFO agent step ok tool=search latency=194ms
+2026-12-12 09:49:32 INFO agent step ok tool=search latency=125ms
+2026-12-12 09:49:51 INFO agent step ok tool=search latency=84ms
+2026-12-12 09:50:00 INFO agent step ok tool=search latency=84ms
+2026-12-12 09:50:35 INFO agent step ok tool=search latency=128ms
+2026-12-12 09:50:46 INFO agent step ok tool=search latency=209ms
+2026-12-12 09:51:06 INFO agent step ok tool=search latency=190ms
+2026-12-12 09:51:34 INFO agent step ok tool=search latency=180ms
+2026-12-12 09:51:42 INFO agent step ok tool=search latency=206ms
+2026-12-12 09:51:59 INFO agent step ok tool=search latency=194ms
+2026-12-12 09:52:03 INFO agent step ok tool=search latency=113ms
+2026-12-12 09:52:12 INFO agent step ok tool=search latency=115ms
+2026-12-12 09:52:14 INFO agent step ok tool=search latency=167ms
+2026-12-12 09:52:25 INFO agent step ok tool=search latency=168ms
+2026-12-12 09:52:30 ERROR upstream returned 503 tool=search
+2026-12-12 09:52:44 INFO agent step ok tool=search latency=135ms
+2026-12-12 09:53:03 INFO agent step ok tool=search latency=101ms
+2026-12-12 09:53:27 INFO agent step ok tool=search latency=121ms
+2026-12-12 09:53:42 INFO agent step ok tool=search latency=152ms
+2026-12-12 09:53:42 INFO agent step ok tool=search latency=177ms
+2026-12-12 09:53:55 INFO agent step ok tool=search latency=209ms
+2026-12-12 09:54:00 INFO agent step ok tool=search latency=147ms
+2026-12-12 09:54:02 INFO agent step ok tool=search latency=197ms
+2026-12-12 09:54:11 INFO agent step ok tool=search latency=120ms
+2026-12-12 09:54:17 INFO agent step ok tool=search latency=194ms
+2026-12-12 09:54:23 INFO agent step ok tool=search latency=164ms
+2026-12-12 09:55:11 INFO agent step ok tool=search latency=80ms
+2026-12-12 09:55:13 INFO agent step ok tool=search latency=171ms
+2026-12-12 09:55:15 INFO agent step ok tool=search latency=88ms
+2026-12-12 09:55:21 INFO agent step ok tool=search latency=177ms
+2026-12-12 09:55:56 INFO agent step ok tool=search latency=159ms
+2026-12-12 09:56:05 INFO agent step ok tool=search latency=147ms
+2026-12-12 09:56:15 INFO agent step ok tool=search latency=209ms
+2026-12-12 09:56:32 INFO agent step ok tool=search latency=131ms
+2026-12-12 09:56:49 INFO agent step ok tool=search latency=81ms
+2026-12-12 09:56:52 INFO agent step ok tool=search latency=102ms
+2026-12-12 09:57:19 INFO agent step ok tool=search latency=157ms
+2026-12-12 09:57:25 INFO agent step ok tool=search latency=85ms
+2026-12-12 09:57:40 INFO agent step ok tool=search latency=139ms
+2026-12-12 09:58:09 INFO agent step ok tool=search latency=152ms
+2026-12-12 09:58:24 INFO agent step ok tool=search latency=163ms
+2026-12-12 09:58:42 INFO agent step ok tool=search latency=232ms
+2026-12-12 09:58:46 INFO agent step ok tool=search latency=206ms
+2026-12-12 09:59:02 INFO agent step ok tool=search latency=211ms
+2026-12-12 09:59:08 INFO agent step ok tool=search latency=214ms
+2026-12-12 09:59:40 INFO agent step ok tool=search latency=189ms
+2026-12-12 09:59:46 INFO agent step ok tool=search latency=209ms
+2026-12-12 10:00:05 INFO agent step ok tool=search latency=87ms
+2026-12-12 10:00:30 ERROR upstream returned 503 tool=search
+2026-12-12 10:00:51 INFO agent step ok tool=search latency=138ms
+2026-12-12 10:00:52 INFO agent step ok tool=search latency=229ms
+2026-12-12 10:01:06 INFO agent step ok tool=search latency=176ms
+2026-12-12 10:01:35 INFO agent step ok tool=search latency=92ms
+2026-12-12 10:01:40 INFO agent step ok tool=search latency=216ms
+2026-12-12 10:01:40 INFO agent step ok tool=search latency=84ms
+2026-12-12 10:01:53 INFO agent step ok tool=search latency=195ms
+2026-12-12 10:02:04 INFO agent step ok tool=search latency=201ms
+2026-12-12 10:02:05 INFO agent step ok tool=search latency=214ms
+2026-12-12 10:02:16 INFO agent step ok tool=search latency=80ms
+2026-12-12 10:02:29 INFO agent step ok tool=search latency=97ms
+2026-12-12 10:02:47 INFO agent step ok tool=search latency=208ms
+2026-12-12 10:02:57 INFO agent step ok tool=search latency=217ms
+2026-12-12 10:03:14 INFO agent step ok tool=search latency=197ms
+2026-12-12 10:03:15 INFO agent step ok tool=search latency=132ms
+2026-12-12 10:03:54 INFO agent step ok tool=search latency=147ms
+2026-12-12 10:04:04 INFO agent step ok tool=search latency=202ms
+2026-12-12 10:04:04 INFO agent step ok tool=search latency=233ms
+2026-12-12 10:04:09 INFO agent step ok tool=search latency=164ms
+2026-12-12 10:04:39 INFO agent step ok tool=search latency=130ms
+2026-12-12 10:04:49 INFO agent step ok tool=search latency=91ms
+2026-12-12 10:04:58 INFO agent step ok tool=search latency=153ms
+2026-12-12 10:05:08 INFO agent step ok tool=search latency=83ms
+2026-12-12 10:05:30 INFO agent step ok tool=search latency=95ms
+2026-12-12 10:05:31 INFO agent step ok tool=search latency=148ms
+2026-12-12 10:05:39 INFO agent step ok tool=search latency=225ms
+2026-12-12 10:05:43 INFO agent step ok tool=search latency=105ms
+2026-12-12 10:06:12 INFO agent step ok tool=search latency=159ms
+2026-12-12 10:06:18 INFO agent step ok tool=search latency=198ms
+2026-12-12 10:06:18 INFO agent step ok tool=search latency=212ms
+2026-12-12 10:06:29 INFO agent step ok tool=search latency=199ms
+2026-12-12 10:06:49 INFO agent step ok tool=search latency=110ms
+2026-12-12 10:06:57 INFO agent step ok tool=search latency=220ms
+2026-12-12 10:07:01 INFO agent step ok tool=search latency=154ms
+2026-12-12 10:07:24 INFO agent step ok tool=search latency=133ms
+2026-12-12 10:07:28 INFO agent step ok tool=search latency=148ms
+2026-12-12 10:07:29 INFO agent step ok tool=search latency=99ms
+2026-12-12 10:07:30 ERROR upstream returned 503 tool=search
+2026-12-12 10:07:52 INFO agent step ok tool=search latency=209ms
+2026-12-12 10:07:58 INFO agent step ok tool=search latency=133ms
+2026-12-12 10:08:08 INFO agent step ok tool=search latency=234ms
+2026-12-12 10:08:09 INFO agent step ok tool=search latency=214ms
+2026-12-12 10:08:16 INFO agent step ok tool=search latency=172ms
+2026-12-12 10:09:14 INFO agent step ok tool=search latency=207ms
+2026-12-12 10:09:25 INFO agent step ok tool=search latency=86ms
+2026-12-12 10:09:45 INFO agent step ok tool=search latency=173ms
+2026-12-12 10:09:56 INFO agent step ok tool=search latency=108ms
+2026-12-12 10:09:57 INFO agent step ok tool=search latency=204ms
+2026-12-12 10:10:07 INFO agent step ok tool=search latency=164ms
+2026-12-12 10:10:24 INFO agent step ok tool=search latency=160ms
+2026-12-12 10:10:25 INFO agent step ok tool=search latency=157ms
+2026-12-12 10:10:26 INFO agent step ok tool=search latency=168ms
+2026-12-12 10:10:30 ERROR upstream returned 503 tool=search
+2026-12-12 10:10:43 INFO agent step ok tool=search latency=195ms
+2026-12-12 10:10:46 INFO agent step ok tool=search latency=116ms
+2026-12-12 10:11:07 INFO agent step ok tool=search latency=130ms
+2026-12-12 10:11:16 INFO agent step ok tool=search latency=175ms
+2026-12-12 10:11:30 ERROR upstream returned 503 tool=search
+2026-12-12 10:11:45 INFO agent step ok tool=search latency=83ms
+2026-12-12 10:11:53 INFO agent step ok tool=search latency=181ms
+2026-12-12 10:11:57 INFO agent step ok tool=search latency=154ms
+2026-12-12 10:12:04 INFO agent step ok tool=search latency=172ms
+2026-12-12 10:12:17 INFO agent step ok tool=search latency=106ms
+2026-12-12 10:12:30 ERROR upstream returned 503 tool=search
+2026-12-12 10:12:48 INFO agent step ok tool=search latency=150ms
+2026-12-12 10:12:54 INFO agent step ok tool=search latency=92ms
+2026-12-12 10:12:55 INFO agent step ok tool=search latency=230ms
+2026-12-12 10:12:59 INFO agent step ok tool=search latency=189ms
+2026-12-12 10:13:15 INFO agent step ok tool=search latency=148ms
+2026-12-12 10:13:20 INFO agent step ok tool=search latency=128ms
+2026-12-12 10:13:27 INFO agent step ok tool=search latency=210ms
+2026-12-12 10:13:40 INFO agent step ok tool=search latency=118ms
+2026-12-12 10:13:49 INFO agent step ok tool=search latency=175ms
+2026-12-12 10:14:03 INFO agent step ok tool=search latency=185ms
+2026-12-12 10:14:35 INFO agent step ok tool=search latency=132ms
+2026-12-12 10:14:46 INFO agent step ok tool=search latency=100ms
+2026-12-12 10:14:51 INFO agent step ok tool=search latency=182ms
+2026-12-12 10:14:56 INFO agent step ok tool=search latency=87ms
+2026-12-12 10:14:58 INFO agent step ok tool=search latency=221ms
+2026-12-12 10:15:08 INFO agent step ok tool=search latency=123ms
+2026-12-12 10:15:31 INFO agent step ok tool=search latency=92ms
+2026-12-12 10:15:41 INFO agent step ok tool=search latency=153ms
+2026-12-12 10:15:58 INFO agent step ok tool=search latency=220ms
+2026-12-12 10:16:16 INFO agent step ok tool=search latency=146ms
+2026-12-12 10:16:18 INFO agent step ok tool=search latency=156ms
+2026-12-12 10:16:19 INFO agent step ok tool=search latency=203ms
+2026-12-12 10:16:25 INFO agent step ok tool=search latency=141ms
+2026-12-12 10:16:35 INFO agent step ok tool=search latency=180ms
+2026-12-12 10:17:04 INFO agent step ok tool=search latency=133ms
+2026-12-12 10:17:28 INFO agent step ok tool=search latency=165ms
+2026-12-12 10:17:32 INFO agent step ok tool=search latency=207ms
+2026-12-12 10:17:35 INFO agent step ok tool=search latency=136ms
+2026-12-12 10:18:11 INFO agent step ok tool=search latency=167ms
+2026-12-12 10:18:15 INFO agent step ok tool=search latency=103ms
+2026-12-12 10:18:20 INFO agent step ok tool=search latency=141ms
+2026-12-12 10:18:27 INFO agent step ok tool=search latency=115ms
+2026-12-12 10:18:35 INFO agent step ok tool=search latency=103ms
+2026-12-12 10:18:35 INFO agent step ok tool=search latency=129ms
+2026-12-12 10:19:24 INFO agent step ok tool=search latency=185ms
+2026-12-12 10:19:47 INFO agent step ok tool=search latency=185ms
+2026-12-12 10:19:47 INFO agent step ok tool=search latency=214ms
+2026-12-12 10:19:56 INFO agent step ok tool=search latency=85ms
+2026-12-12 10:20:08 INFO agent step ok tool=search latency=208ms
+2026-12-12 10:20:21 INFO agent step ok tool=search latency=95ms
+2026-12-12 10:20:31 INFO agent step ok tool=search latency=151ms
+2026-12-12 10:20:33 INFO agent step ok tool=search latency=135ms
+2026-12-12 10:20:36 INFO agent step ok tool=search latency=172ms
+2026-12-12 10:21:24 INFO agent step ok tool=search latency=182ms
+2026-12-12 10:21:27 INFO agent step ok tool=search latency=159ms
+2026-12-12 10:21:41 INFO agent step ok tool=search latency=194ms
+2026-12-12 10:21:54 INFO agent step ok tool=search latency=85ms
+2026-12-12 10:22:00 INFO agent step ok tool=search latency=98ms
+2026-12-12 10:22:25 INFO agent step ok tool=search latency=215ms
+2026-12-12 10:22:28 INFO agent step ok tool=search latency=143ms
+2026-12-12 10:22:37 INFO agent step ok tool=search latency=205ms
+2026-12-12 10:22:45 INFO agent step ok tool=search latency=201ms
+2026-12-12 10:22:54 INFO agent step ok tool=search latency=199ms
+2026-12-12 10:23:05 INFO agent step ok tool=search latency=221ms
+2026-12-12 10:23:09 INFO agent step ok tool=search latency=118ms
+2026-12-12 10:23:33 INFO agent step ok tool=search latency=107ms
+2026-12-12 10:23:52 INFO agent step ok tool=search latency=197ms
+2026-12-12 10:24:14 INFO agent step ok tool=search latency=225ms
+2026-12-12 10:24:50 INFO agent step ok tool=search latency=112ms
+2026-12-12 10:24:58 INFO agent step ok tool=search latency=89ms
+2026-12-12 10:25:06 INFO agent step ok tool=search latency=98ms
+2026-12-12 10:25:08 INFO agent step ok tool=search latency=240ms
+2026-12-12 10:25:16 INFO agent step ok tool=search latency=215ms
+2026-12-12 10:25:40 INFO agent step ok tool=search latency=191ms
+2026-12-12 10:25:44 INFO agent step ok tool=search latency=108ms
+2026-12-12 10:26:00 INFO agent step ok tool=search latency=82ms
+2026-12-12 10:26:14 INFO agent step ok tool=search latency=233ms
+2026-12-12 10:26:24 INFO agent step ok tool=search latency=146ms
+2026-12-12 10:26:34 INFO agent step ok tool=search latency=157ms
+2026-12-12 10:27:15 INFO agent step ok tool=search latency=220ms
+2026-12-12 10:27:15 INFO agent step ok tool=search latency=87ms
+2026-12-12 10:27:20 INFO agent step ok tool=search latency=142ms
+2026-12-12 10:27:26 INFO agent step ok tool=search latency=158ms
+2026-12-12 10:27:30 ERROR upstream returned 503 tool=search
+2026-12-12 10:27:30 INFO agent step ok tool=search latency=214ms
+2026-12-12 10:28:05 INFO agent step ok tool=search latency=145ms
+2026-12-12 10:28:14 INFO agent step ok tool=search latency=188ms
+2026-12-12 10:28:31 INFO agent step ok tool=search latency=187ms
+2026-12-12 10:28:59 INFO agent step ok tool=search latency=174ms
+2026-12-12 10:29:23 INFO agent step ok tool=search latency=181ms
+2026-12-12 10:29:44 INFO agent step ok tool=search latency=166ms
+2026-12-12 10:29:45 INFO agent step ok tool=search latency=187ms
+2026-12-12 10:30:03 ERROR tool call timeout after 4954ms tool=search
+2026-12-12 10:30:03 ERROR tool call timeout after 5052ms tool=search
+2026-12-12 10:30:04 INFO agent step ok tool=search latency=132ms
+2026-12-12 10:30:06 ERROR tool call timeout after 5059ms tool=search
+2026-12-12 10:30:09 ERROR tool call timeout after 5000ms tool=search
+2026-12-12 10:30:11 ERROR tool call timeout after 4957ms tool=search
+2026-12-12 10:30:14 INFO agent step ok tool=search latency=199ms
+2026-12-12 10:30:16 ERROR tool call timeout after 5094ms tool=search
+2026-12-12 10:30:19 INFO agent step ok tool=search latency=129ms
+2026-12-12 10:30:31 ERROR tool call timeout after 5006ms tool=search
+2026-12-12 10:30:31 ERROR tool call timeout after 5056ms tool=search
+2026-12-12 10:30:31 INFO agent step ok tool=search latency=131ms
+2026-12-12 10:30:47 INFO agent step ok tool=search latency=209ms
+2026-12-12 10:30:56 ERROR tool call timeout after 4975ms tool=search
+2026-12-12 10:30:58 ERROR tool call timeout after 5070ms tool=search
+2026-12-12 10:31:02 ERROR tool call timeout after 4979ms tool=search
+2026-12-12 10:31:05 ERROR tool call timeout after 4942ms tool=search
+2026-12-12 10:31:11 ERROR tool call timeout after 5067ms tool=search
+2026-12-12 10:31:21 ERROR tool call timeout after 4948ms tool=search
+2026-12-12 10:31:25 ERROR tool call timeout after 5015ms tool=search
+2026-12-12 10:31:26 INFO agent step ok tool=search latency=93ms
+2026-12-12 10:31:38 INFO agent step ok tool=search latency=116ms
+2026-12-12 10:31:45 INFO agent step ok tool=search latency=95ms
+2026-12-12 10:31:46 ERROR tool call timeout after 4928ms tool=search
+2026-12-12 10:31:47 ERROR tool call timeout after 5019ms tool=search
+2026-12-12 10:31:56 ERROR tool call timeout after 4980ms tool=search
+2026-12-12 10:31:57 ERROR tool call timeout after 5082ms tool=search
+2026-12-12 10:31:59 ERROR tool call timeout after 5034ms tool=search
+2026-12-12 10:32:00 INFO agent step ok tool=search latency=100ms
+2026-12-12 10:32:05 ERROR tool call timeout after 4912ms tool=search
+2026-12-12 10:32:10 INFO agent step ok tool=search latency=107ms
+2026-12-12 10:32:12 ERROR tool call timeout after 4995ms tool=search
+2026-12-12 10:32:13 ERROR tool call timeout after 4997ms tool=search
+2026-12-12 10:32:17 INFO agent step ok tool=search latency=100ms
+2026-12-12 10:32:21 INFO agent step ok tool=search latency=193ms
+2026-12-12 10:32:22 ERROR tool call timeout after 5096ms tool=search
+2026-12-12 10:32:22 INFO agent step ok tool=search latency=187ms
+2026-12-12 10:32:34 ERROR tool call timeout after 5014ms tool=search
+2026-12-12 10:32:35 ERROR tool call timeout after 5094ms tool=search
+2026-12-12 10:32:45 ERROR tool call timeout after 5021ms tool=search
+2026-12-12 10:32:52 ERROR tool call timeout after 4979ms tool=search
+2026-12-12 10:32:52 ERROR tool call timeout after 5010ms tool=search
+2026-12-12 10:32:53 INFO agent step ok tool=search latency=175ms
+2026-12-12 10:33:01 INFO agent step ok tool=search latency=185ms
+2026-12-12 10:33:02 ERROR tool call timeout after 4996ms tool=search
+2026-12-12 10:33:02 ERROR tool call timeout after 5018ms tool=search
+2026-12-12 10:33:04 ERROR tool call timeout after 4915ms tool=search
+2026-12-12 10:33:15 INFO agent step ok tool=search latency=240ms
+2026-12-12 10:33:16 ERROR tool call timeout after 4949ms tool=search
+2026-12-12 10:33:16 ERROR tool call timeout after 5091ms tool=search
+2026-12-12 10:33:17 ERROR tool call timeout after 4985ms tool=search
+2026-12-12 10:33:20 ERROR tool call timeout after 4970ms tool=search
+2026-12-12 10:33:20 INFO agent step ok tool=search latency=173ms
+2026-12-12 10:33:21 ERROR tool call timeout after 4992ms tool=search
+2026-12-12 10:33:39 ERROR tool call timeout after 4911ms tool=search
+2026-12-12 10:33:45 ERROR tool call timeout after 5076ms tool=search
+2026-12-12 10:33:47 ERROR tool call timeout after 4916ms tool=search
+2026-12-12 10:33:47 INFO agent step ok tool=search latency=201ms
+2026-12-12 10:33:57 ERROR tool call timeout after 5055ms tool=search
+2026-12-12 10:34:00 INFO agent step ok tool=search latency=232ms
+2026-12-12 10:34:01 INFO agent step ok tool=search latency=139ms
+2026-12-12 10:34:06 INFO agent step ok tool=search latency=201ms
+2026-12-12 10:34:08 ERROR tool call timeout after 5027ms tool=search
+2026-12-12 10:34:11 ERROR tool call timeout after 4902ms tool=search
+2026-12-12 10:34:19 ERROR tool call timeout after 5077ms tool=search
+2026-12-12 10:34:20 ERROR tool call timeout after 4981ms tool=search
+2026-12-12 10:34:29 ERROR tool call timeout after 4992ms tool=search
+2026-12-12 10:34:38 ERROR tool call timeout after 4960ms tool=search
+2026-12-12 10:34:45 INFO agent step ok tool=search latency=199ms
+2026-12-12 10:34:49 ERROR tool call timeout after 4938ms tool=search
+2026-12-12 10:34:50 ERROR tool call timeout after 4964ms tool=search
+2026-12-12 10:34:50 ERROR tool call timeout after 5100ms tool=search
+2026-12-12 10:34:51 ERROR tool call timeout after 5089ms tool=search
+2026-12-12 10:34:52 ERROR tool call timeout after 5026ms tool=search
+2026-12-12 10:34:58 ERROR tool call timeout after 5010ms tool=search
+2026-12-12 10:34:58 INFO agent step ok tool=search latency=96ms
+2026-12-12 10:35:04 ERROR tool call timeout after 4967ms tool=search
+2026-12-12 10:35:10 ERROR tool call timeout after 5009ms tool=search
+2026-12-12 10:35:13 ERROR tool call timeout after 4924ms tool=search
+2026-12-12 10:35:15 INFO agent step ok tool=search latency=184ms
+2026-12-12 10:35:25 INFO agent step ok tool=search latency=120ms
+2026-12-12 10:35:26 ERROR tool call timeout after 5027ms tool=search
+2026-12-12 10:35:30 ERROR tool call timeout after 5041ms tool=search
+2026-12-12 10:35:32 INFO agent step ok tool=search latency=130ms
+2026-12-12 10:35:34 ERROR tool call timeout after 4983ms tool=search
+2026-12-12 10:35:39 ERROR tool call timeout after 4921ms tool=search
+2026-12-12 10:35:41 ERROR tool call timeout after 4908ms tool=search
+2026-12-12 10:35:56 ERROR tool call timeout after 4926ms tool=search
+2026-12-12 10:36:04 ERROR tool call timeout after 5001ms tool=search
+2026-12-12 10:36:08 INFO agent step ok tool=search latency=186ms
+2026-12-12 10:36:09 ERROR tool call timeout after 4972ms tool=search
+2026-12-12 10:36:11 INFO agent step ok tool=search latency=139ms
+2026-12-12 10:36:12 ERROR tool call timeout after 4983ms tool=search
+2026-12-12 10:36:12 ERROR tool call timeout after 5012ms tool=search
+2026-12-12 10:36:15 ERROR tool call timeout after 4947ms tool=search
+2026-12-12 10:36:15 ERROR tool call timeout after 4960ms tool=search
+2026-12-12 10:36:18 ERROR tool call timeout after 4971ms tool=search
+2026-12-12 10:36:23 ERROR tool call timeout after 4965ms tool=search
+2026-12-12 10:36:29 INFO agent step ok tool=search latency=238ms
+2026-12-12 10:36:36 ERROR tool call timeout after 4968ms tool=search
+2026-12-12 10:36:47 ERROR tool call timeout after 4966ms tool=search
+2026-12-12 10:36:47 INFO agent step ok tool=search latency=217ms
+2026-12-12 10:36:54 INFO agent step ok tool=search latency=111ms
+2026-12-12 10:36:56 ERROR tool call timeout after 5048ms tool=search
+2026-12-12 10:36:57 INFO agent step ok tool=search latency=140ms
+2026-12-12 10:37:02 ERROR tool call timeout after 4975ms tool=search
+2026-12-12 10:37:02 INFO agent step ok tool=search latency=106ms
+2026-12-12 10:37:03 ERROR tool call timeout after 4948ms tool=search
+2026-12-12 10:37:12 ERROR tool call timeout after 4919ms tool=search
+2026-12-12 10:37:14 ERROR tool call timeout after 4930ms tool=search
+2026-12-12 10:37:15 INFO agent step ok tool=search latency=209ms
+2026-12-12 10:37:23 ERROR tool call timeout after 5031ms tool=search
+2026-12-12 10:37:30 ERROR tool call timeout after 4959ms tool=search
+2026-12-12 10:37:33 INFO agent step ok tool=search latency=139ms
+2026-12-12 10:37:38 ERROR tool call timeout after 5049ms tool=search
+2026-12-12 10:37:41 INFO agent step ok tool=search latency=105ms
+2026-12-12 10:37:41 INFO agent step ok tool=search latency=198ms
+2026-12-12 10:37:53 ERROR tool call timeout after 5014ms tool=search
+2026-12-12 10:37:58 ERROR tool call timeout after 4995ms tool=search
+2026-12-12 10:38:02 ERROR tool call timeout after 5053ms tool=search
+2026-12-12 10:38:06 INFO agent step ok tool=search latency=232ms
+2026-12-12 10:38:09 ERROR tool call timeout after 4911ms tool=search
+2026-12-12 10:38:13 ERROR tool call timeout after 4909ms tool=search
+2026-12-12 10:38:13 ERROR tool call timeout after 4965ms tool=search
+2026-12-12 10:38:16 INFO agent step ok tool=search latency=81ms
+2026-12-12 10:38:23 ERROR tool call timeout after 4947ms tool=search
+2026-12-12 10:38:23 ERROR tool call timeout after 4987ms tool=search
+2026-12-12 10:38:26 ERROR tool call timeout after 5073ms tool=search
+2026-12-12 10:38:28 INFO agent step ok tool=search latency=234ms
+2026-12-12 10:38:45 INFO agent step ok tool=search latency=238ms
+2026-12-12 10:38:46 ERROR tool call timeout after 5066ms tool=search
+2026-12-12 10:38:52 ERROR tool call timeout after 4902ms tool=search
+2026-12-12 10:38:52 ERROR tool call timeout after 4983ms tool=search
+2026-12-12 10:38:58 ERROR tool call timeout after 4952ms tool=search
+2026-12-12 10:39:01 ERROR tool call timeout after 5096ms tool=search
+2026-12-12 10:39:02 INFO agent step ok tool=search latency=206ms
+2026-12-12 10:39:04 INFO agent step ok tool=search latency=132ms
+2026-12-12 10:39:04 INFO agent step ok tool=search latency=184ms
+2026-12-12 10:39:05 ERROR tool call timeout after 5067ms tool=search
+2026-12-12 10:39:06 INFO agent step ok tool=search latency=181ms
+2026-12-12 10:39:10 ERROR tool call timeout after 5001ms tool=search
+2026-12-12 10:39:19 ERROR tool call timeout after 5090ms tool=search
+2026-12-12 10:39:26 ERROR tool call timeout after 4913ms tool=search
+2026-12-12 10:39:26 ERROR tool call timeout after 4972ms tool=search
+2026-12-12 10:39:26 ERROR tool call timeout after 5006ms tool=search
+2026-12-12 10:39:35 ERROR tool call timeout after 4939ms tool=search
+2026-12-12 10:39:35 INFO agent step ok tool=search latency=203ms
+2026-12-12 10:39:36 ERROR tool call timeout after 4991ms tool=search
+2026-12-12 10:39:40 ERROR tool call timeout after 5036ms tool=search
+2026-12-12 10:39:41 ERROR tool call timeout after 4950ms tool=search
+2026-12-12 10:39:42 ERROR tool call timeout after 4978ms tool=search
+2026-12-12 10:39:44 ERROR tool call timeout after 4969ms tool=search
+2026-12-12 10:39:51 ERROR tool call timeout after 4993ms tool=search
+2026-12-12 10:40:13 INFO agent step ok tool=search latency=81ms
+2026-12-12 10:40:25 INFO agent step ok tool=search latency=227ms
+2026-12-12 10:40:27 INFO agent step ok tool=search latency=109ms
+2026-12-12 10:40:27 INFO agent step ok tool=search latency=120ms
+2026-12-12 10:40:46 INFO agent step ok tool=search latency=183ms
+2026-12-12 10:40:52 INFO agent step ok tool=search latency=103ms
+2026-12-12 10:41:03 INFO agent step ok tool=search latency=221ms
+2026-12-12 10:41:05 INFO agent step ok tool=search latency=226ms
+2026-12-12 10:41:08 INFO agent step ok tool=search latency=83ms
+2026-12-12 10:41:09 INFO agent step ok tool=search latency=181ms
+2026-12-12 10:41:39 INFO agent step ok tool=search latency=174ms
+2026-12-12 10:41:49 INFO agent step ok tool=search latency=121ms
+2026-12-12 10:42:09 INFO agent step ok tool=search latency=169ms
+2026-12-12 10:42:18 INFO agent step ok tool=search latency=121ms
+2026-12-12 10:42:33 INFO agent step ok tool=search latency=123ms
+2026-12-12 10:42:59 INFO agent step ok tool=search latency=97ms
+2026-12-12 10:43:19 INFO agent step ok tool=search latency=112ms
+2026-12-12 10:43:20 INFO agent step ok tool=search latency=93ms
+2026-12-12 10:43:38 INFO agent step ok tool=search latency=179ms
+2026-12-12 10:43:48 INFO agent step ok tool=search latency=130ms
+2026-12-12 10:43:53 INFO agent step ok tool=search latency=91ms
+2026-12-12 10:43:58 INFO agent step ok tool=search latency=203ms
+2026-12-12 10:44:39 INFO agent step ok tool=search latency=130ms
+2026-12-12 10:44:39 INFO agent step ok tool=search latency=183ms
+2026-12-12 10:44:40 INFO agent step ok tool=search latency=136ms
+2026-12-12 10:44:53 INFO agent step ok tool=search latency=201ms
+2026-12-12 10:45:02 INFO agent step ok tool=search latency=182ms
+2026-12-12 10:45:07 INFO agent step ok tool=search latency=118ms
+2026-12-12 10:45:24 INFO agent step ok tool=search latency=171ms
+2026-12-12 10:45:33 INFO agent step ok tool=search latency=120ms
+2026-12-12 10:46:02 INFO agent step ok tool=search latency=223ms
+2026-12-12 10:46:07 INFO agent step ok tool=search latency=179ms
+2026-12-12 10:46:42 INFO agent step ok tool=search latency=162ms
+2026-12-12 10:46:53 INFO agent step ok tool=search latency=89ms
+2026-12-12 10:47:15 INFO agent step ok tool=search latency=188ms
+2026-12-12 10:47:19 INFO agent step ok tool=search latency=229ms
+2026-12-12 10:47:24 INFO agent step ok tool=search latency=174ms
+2026-12-12 10:47:28 INFO agent step ok tool=search latency=208ms
+2026-12-12 10:47:41 INFO agent step ok tool=search latency=187ms
+2026-12-12 10:48:00 INFO agent step ok tool=search latency=238ms
+2026-12-12 10:48:15 INFO agent step ok tool=search latency=194ms
+2026-12-12 10:48:31 INFO agent step ok tool=search latency=199ms
+2026-12-12 10:49:04 INFO agent step ok tool=search latency=112ms
+2026-12-12 10:49:22 INFO agent step ok tool=search latency=190ms
+2026-12-12 10:49:23 INFO agent step ok tool=search latency=103ms
+2026-12-12 10:49:25 INFO agent step ok tool=search latency=107ms
+2026-12-12 10:49:51 INFO agent step ok tool=search latency=201ms
+2026-12-12 10:49:53 INFO agent step ok tool=search latency=125ms
+2026-12-12 10:50:02 INFO agent step ok tool=search latency=113ms
+2026-12-12 10:50:05 INFO agent step ok tool=search latency=160ms
+2026-12-12 10:50:30 ERROR upstream returned 503 tool=search
+2026-12-12 10:50:49 INFO agent step ok tool=search latency=210ms
+2026-12-12 10:51:01 INFO agent step ok tool=search latency=96ms
+2026-12-12 10:51:12 INFO agent step ok tool=search latency=113ms
+2026-12-12 10:51:18 INFO agent step ok tool=search latency=122ms
+2026-12-12 10:51:39 INFO agent step ok tool=search latency=108ms
+2026-12-12 10:51:41 INFO agent step ok tool=search latency=114ms
+2026-12-12 10:51:56 INFO agent step ok tool=search latency=205ms
+2026-12-12 10:52:04 INFO agent step ok tool=search latency=169ms
+2026-12-12 10:52:10 INFO agent step ok tool=search latency=162ms
+2026-12-12 10:52:39 INFO agent step ok tool=search latency=144ms
+2026-12-12 10:52:57 INFO agent step ok tool=search latency=237ms
+2026-12-12 10:53:09 INFO agent step ok tool=search latency=145ms
+2026-12-12 10:53:13 INFO agent step ok tool=search latency=231ms
+2026-12-12 10:53:16 INFO agent step ok tool=search latency=237ms
+2026-12-12 10:53:20 INFO agent step ok tool=search latency=175ms
+2026-12-12 10:53:30 ERROR upstream returned 503 tool=search
+2026-12-12 10:53:32 INFO agent step ok tool=search latency=140ms
+2026-12-12 10:53:32 INFO agent step ok tool=search latency=202ms
+2026-12-12 10:54:25 INFO agent step ok tool=search latency=121ms
+2026-12-12 10:54:40 INFO agent step ok tool=search latency=151ms
+2026-12-12 10:54:43 INFO agent step ok tool=search latency=163ms
+2026-12-12 10:54:57 INFO agent step ok tool=search latency=176ms
+2026-12-12 10:55:03 INFO agent step ok tool=search latency=172ms
+2026-12-12 10:55:07 INFO agent step ok tool=search latency=215ms
+2026-12-12 10:55:35 INFO agent step ok tool=search latency=213ms
+2026-12-12 10:55:37 INFO agent step ok tool=search latency=106ms
+2026-12-12 10:55:55 INFO agent step ok tool=search latency=195ms
+2026-12-12 10:56:09 INFO agent step ok tool=search latency=172ms
+2026-12-12 10:56:16 INFO agent step ok tool=search latency=176ms
+2026-12-12 10:56:21 INFO agent step ok tool=search latency=100ms
+2026-12-12 10:56:23 INFO agent step ok tool=search latency=227ms
+2026-12-12 10:56:28 INFO agent step ok tool=search latency=138ms
+2026-12-12 10:56:47 INFO agent step ok tool=search latency=175ms
+2026-12-12 10:57:16 INFO agent step ok tool=search latency=159ms
+2026-12-12 10:57:18 INFO agent step ok tool=search latency=212ms
+2026-12-12 10:57:40 INFO agent step ok tool=search latency=229ms
+2026-12-12 10:58:14 INFO agent step ok tool=search latency=118ms
+2026-12-12 10:58:18 INFO agent step ok tool=search latency=237ms
+2026-12-12 10:58:40 INFO agent step ok tool=search latency=190ms
+2026-12-12 10:58:46 INFO agent step ok tool=search latency=80ms
+2026-12-12 10:58:47 INFO agent step ok tool=search latency=88ms
+2026-12-12 10:59:01 INFO agent step ok tool=search latency=93ms
+2026-12-12 10:59:08 INFO agent step ok tool=search latency=205ms
+2026-12-12 10:59:14 INFO agent step ok tool=search latency=236ms
+2026-12-12 10:59:30 ERROR upstream returned 503 tool=search
+2026-12-12 10:59:41 INFO agent step ok tool=search latency=91ms
+2026-12-12 10:59:57 INFO agent step ok tool=search latency=92ms
+2026-12-12 11:00:19 INFO agent step ok tool=search latency=107ms
+2026-12-12 11:00:19 INFO agent step ok tool=search latency=230ms
+2026-12-12 11:00:26 INFO agent step ok tool=search latency=229ms
+2026-12-12 11:00:33 INFO agent step ok tool=search latency=171ms
+2026-12-12 11:00:34 INFO agent step ok tool=search latency=137ms
+2026-12-12 11:01:00 INFO agent step ok tool=search latency=142ms
+2026-12-12 11:01:10 INFO agent step ok tool=search latency=114ms
+2026-12-12 11:01:28 INFO agent step ok tool=search latency=104ms
+2026-12-12 11:01:30 ERROR upstream returned 503 tool=search
+2026-12-12 11:01:39 INFO agent step ok tool=search latency=201ms
+2026-12-12 11:01:45 INFO agent step ok tool=search latency=118ms
+2026-12-12 11:02:00 INFO agent step ok tool=search latency=94ms
+2026-12-12 11:02:25 INFO agent step ok tool=search latency=147ms
+2026-12-12 11:02:41 INFO agent step ok tool=search latency=223ms
+2026-12-12 11:02:55 INFO agent step ok tool=search latency=149ms
+2026-12-12 11:03:02 INFO agent step ok tool=search latency=95ms
+2026-12-12 11:03:15 INFO agent step ok tool=search latency=122ms
+2026-12-12 11:03:34 INFO agent step ok tool=search latency=86ms
+2026-12-12 11:03:38 INFO agent step ok tool=search latency=212ms
+2026-12-12 11:03:46 INFO agent step ok tool=search latency=206ms
+2026-12-12 11:03:57 INFO agent step ok tool=search latency=80ms
+2026-12-12 11:04:00 INFO agent step ok tool=search latency=236ms
+2026-12-12 11:04:10 INFO agent step ok tool=search latency=94ms
+2026-12-12 11:04:35 INFO agent step ok tool=search latency=130ms
+2026-12-12 11:04:58 INFO agent step ok tool=search latency=106ms
+2026-12-12 11:05:33 INFO agent step ok tool=search latency=235ms
+2026-12-12 11:05:41 INFO agent step ok tool=search latency=186ms
+2026-12-12 11:05:41 INFO agent step ok tool=search latency=209ms
+2026-12-12 11:05:52 INFO agent step ok tool=search latency=236ms
+2026-12-12 11:06:00 INFO agent step ok tool=search latency=176ms
+2026-12-12 11:06:04 INFO agent step ok tool=search latency=156ms
+2026-12-12 11:06:40 INFO agent step ok tool=search latency=92ms
+2026-12-12 11:06:45 INFO agent step ok tool=search latency=217ms
+2026-12-12 11:06:56 INFO agent step ok tool=search latency=202ms
+2026-12-12 11:07:05 INFO agent step ok tool=search latency=195ms
+2026-12-12 11:07:06 INFO agent step ok tool=search latency=146ms
+2026-12-12 11:07:07 INFO agent step ok tool=search latency=165ms
+2026-12-12 11:07:11 INFO agent step ok tool=search latency=137ms
+2026-12-12 11:07:14 INFO agent step ok tool=search latency=89ms
+2026-12-12 11:07:57 INFO agent step ok tool=search latency=147ms
+2026-12-12 11:08:16 INFO agent step ok tool=search latency=155ms
+2026-12-12 11:08:40 INFO agent step ok tool=search latency=221ms
+2026-12-12 11:08:41 INFO agent step ok tool=search latency=135ms
+2026-12-12 11:08:43 INFO agent step ok tool=search latency=191ms
+2026-12-12 11:08:43 INFO agent step ok tool=search latency=213ms
+2026-12-12 11:09:10 INFO agent step ok tool=search latency=146ms
+2026-12-12 11:09:53 INFO agent step ok tool=search latency=131ms
+2026-12-12 11:09:57 INFO agent step ok tool=search latency=140ms
+2026-12-12 11:10:12 INFO agent step ok tool=search latency=179ms
+2026-12-12 11:10:15 INFO agent step ok tool=search latency=177ms
+2026-12-12 11:10:21 INFO agent step ok tool=search latency=233ms
+2026-12-12 11:10:30 INFO agent step ok tool=search latency=200ms
+2026-12-12 11:10:58 INFO agent step ok tool=search latency=217ms
+2026-12-12 11:11:27 INFO agent step ok tool=search latency=139ms
+2026-12-12 11:11:36 INFO agent step ok tool=search latency=158ms
+2026-12-12 11:11:54 INFO agent step ok tool=search latency=86ms
+2026-12-12 11:12:01 INFO agent step ok tool=search latency=108ms
+2026-12-12 11:12:04 INFO agent step ok tool=search latency=224ms
+2026-12-12 11:12:06 INFO agent step ok tool=search latency=239ms
+2026-12-12 11:12:09 INFO agent step ok tool=search latency=88ms
+2026-12-12 11:12:39 INFO agent step ok tool=search latency=229ms
+2026-12-12 11:12:58 INFO agent step ok tool=search latency=123ms
+2026-12-12 11:13:01 INFO agent step ok tool=search latency=90ms
+2026-12-12 11:13:08 INFO agent step ok tool=search latency=90ms
+2026-12-12 11:13:09 INFO agent step ok tool=search latency=87ms
+2026-12-12 11:13:30 ERROR upstream returned 503 tool=search
+2026-12-12 11:13:44 INFO agent step ok tool=search latency=97ms
+2026-12-12 11:13:47 INFO agent step ok tool=search latency=91ms
+2026-12-12 11:14:06 INFO agent step ok tool=search latency=143ms
+2026-12-12 11:14:12 INFO agent step ok tool=search latency=216ms
+2026-12-12 11:14:13 INFO agent step ok tool=search latency=132ms
+2026-12-12 11:14:56 INFO agent step ok tool=search latency=178ms
+2026-12-12 11:14:57 INFO agent step ok tool=search latency=96ms
+2026-12-12 11:15:30 INFO agent step ok tool=search latency=105ms
+2026-12-12 11:15:52 INFO agent step ok tool=search latency=153ms
+2026-12-12 11:15:54 INFO agent step ok tool=search latency=102ms
+2026-12-12 11:16:16 INFO agent step ok tool=search latency=85ms
+2026-12-12 11:16:18 INFO agent step ok tool=search latency=161ms
+2026-12-12 11:16:21 INFO agent step ok tool=search latency=188ms
+2026-12-12 11:16:22 INFO agent step ok tool=search latency=145ms
+2026-12-12 11:17:45 INFO agent step ok tool=search latency=174ms
+2026-12-12 11:17:49 INFO agent step ok tool=search latency=234ms
+2026-12-12 11:17:58 INFO agent step ok tool=search latency=162ms
+2026-12-12 11:18:01 INFO agent step ok tool=search latency=191ms
+2026-12-12 11:18:22 INFO agent step ok tool=search latency=200ms
+2026-12-12 11:18:33 INFO agent step ok tool=search latency=105ms
+2026-12-12 11:18:39 INFO agent step ok tool=search latency=87ms
+2026-12-12 11:18:50 INFO agent step ok tool=search latency=185ms
+2026-12-12 11:19:00 INFO agent step ok tool=search latency=214ms
+2026-12-12 11:19:10 INFO agent step ok tool=search latency=191ms
+2026-12-12 11:19:36 INFO agent step ok tool=search latency=153ms
+2026-12-12 11:19:45 INFO agent step ok tool=search latency=103ms
+2026-12-12 12:05:00 INFO agent step ok tool=search latency=169ms
+2026-12-12 12:05:31 INFO agent step ok tool=search latency=104ms
+2026-12-12 12:05:31 INFO agent step ok tool=search latency=127ms
+2026-12-12 12:06:10 INFO agent step ok tool=search latency=152ms
+2026-12-12 12:06:16 INFO agent step ok tool=search latency=227ms
+2026-12-12 12:06:44 INFO agent step ok tool=search latency=139ms
+2026-12-12 12:06:52 INFO agent step ok tool=search latency=134ms
+2026-12-12 12:06:53 INFO agent step ok tool=search latency=211ms
+2026-12-12 12:07:31 INFO agent step ok tool=search latency=223ms
+2026-12-12 12:07:40 INFO agent step ok tool=search latency=100ms
+2026-12-12 12:07:50 INFO agent step ok tool=search latency=106ms
+2026-12-12 12:08:06 INFO agent step ok tool=search latency=182ms
+2026-12-12 12:08:23 INFO agent step ok tool=search latency=132ms
+2026-12-12 12:08:27 INFO agent step ok tool=search latency=86ms
+2026-12-12 12:08:57 INFO agent step ok tool=search latency=102ms
+2026-12-12 12:08:59 INFO agent step ok tool=search latency=181ms
+2026-12-12 12:09:24 INFO agent step ok tool=search latency=139ms
+2026-12-12 12:09:29 INFO agent step ok tool=search latency=112ms
+2026-12-12 12:09:32 INFO agent step ok tool=search latency=123ms
+2026-12-12 12:09:34 INFO agent step ok tool=search latency=232ms
+2026-12-12 12:09:48 INFO agent step ok tool=search latency=234ms
+2026-12-12 12:09:57 INFO agent step ok tool=search latency=219ms
+2026-12-12 12:10:33 INFO agent step ok tool=search latency=119ms
+2026-12-12 12:10:37 INFO agent step ok tool=search latency=163ms
+2026-12-12 12:10:42 INFO agent step ok tool=search latency=221ms
+2026-12-12 12:10:47 INFO agent step ok tool=search latency=162ms
+2026-12-12 12:10:55 INFO agent step ok tool=search latency=195ms
+2026-12-12 12:11:08 INFO agent step ok tool=search latency=165ms
+2026-12-12 12:11:17 INFO agent step ok tool=search latency=157ms
+2026-12-12 12:11:29 INFO agent step ok tool=search latency=140ms
+2026-12-12 12:11:32 INFO agent step ok tool=search latency=129ms
+2026-12-12 12:11:37 INFO agent step ok tool=search latency=139ms
+2026-12-12 12:11:44 INFO agent step ok tool=search latency=145ms
+2026-12-12 12:12:15 INFO agent step ok tool=search latency=163ms
+2026-12-12 12:12:22 INFO agent step ok tool=search latency=121ms
+2026-12-12 12:12:38 INFO agent step ok tool=search latency=213ms
+2026-12-12 12:12:46 INFO agent step ok tool=search latency=119ms
+2026-12-12 12:13:09 INFO agent step ok tool=search latency=117ms
+2026-12-12 12:13:10 INFO agent step ok tool=search latency=106ms
+2026-12-12 12:13:12 INFO agent step ok tool=search latency=178ms
+2026-12-12 12:13:16 INFO agent step ok tool=search latency=106ms
+2026-12-12 12:14:12 INFO agent step ok tool=search latency=107ms
+2026-12-12 12:14:17 INFO agent step ok tool=search latency=132ms
+2026-12-12 12:14:27 INFO agent step ok tool=search latency=150ms
+2026-12-12 12:14:40 INFO agent step ok tool=search latency=107ms
+2026-12-12 12:14:56 INFO agent step ok tool=search latency=179ms
+2026-12-12 12:15:25 INFO agent step ok tool=search latency=191ms
+2026-12-12 12:15:32 INFO agent step ok tool=search latency=155ms
+2026-12-12 12:15:44 INFO agent step ok tool=search latency=136ms
+2026-12-12 12:16:00 INFO agent step ok tool=search latency=142ms
+2026-12-12 12:16:16 INFO agent step ok tool=search latency=234ms
+2026-12-12 12:16:47 INFO agent step ok tool=search latency=183ms
+2026-12-12 12:16:58 INFO agent step ok tool=search latency=190ms
+2026-12-12 12:17:29 INFO agent step ok tool=search latency=190ms
+2026-12-12 12:17:41 INFO agent step ok tool=search latency=111ms
+2026-12-12 12:17:42 INFO agent step ok tool=search latency=229ms
+2026-12-12 12:17:43 INFO agent step ok tool=search latency=126ms
+2026-12-12 12:17:54 INFO agent step ok tool=search latency=138ms
+2026-12-12 12:17:54 INFO agent step ok tool=search latency=138ms
+2026-12-12 12:18:15 INFO agent step ok tool=search latency=182ms
+2026-12-12 12:18:45 INFO agent step ok tool=search latency=120ms
+2026-12-12 12:18:57 INFO agent step ok tool=search latency=187ms
+2026-12-12 12:19:01 INFO agent step ok tool=search latency=239ms
+2026-12-12 12:19:30 INFO agent step ok tool=search latency=196ms
+2026-12-12 12:19:33 INFO agent step ok tool=search latency=126ms
+2026-12-12 12:19:49 INFO agent step ok tool=search latency=82ms
+2026-12-12 12:19:54 INFO agent step ok tool=search latency=184ms
+2026-12-12 12:19:57 INFO agent step ok tool=search latency=163ms
+2026-12-12 12:20:02 INFO agent step ok tool=search latency=144ms
+2026-12-12 12:20:06 INFO agent step ok tool=search latency=227ms
+2026-12-12 12:20:10 INFO agent step ok tool=search latency=131ms
+2026-12-12 12:20:33 INFO agent step ok tool=search latency=169ms
+2026-12-12 12:20:34 INFO agent step ok tool=search latency=135ms
+2026-12-12 12:20:58 INFO agent step ok tool=search latency=107ms
+2026-12-12 12:21:32 INFO agent step ok tool=search latency=84ms
+2026-12-12 12:21:33 INFO agent step ok tool=search latency=167ms
+2026-12-12 12:21:40 INFO agent step ok tool=search latency=174ms
+2026-12-12 12:21:45 INFO agent step ok tool=search latency=201ms
+2026-12-12 12:22:13 INFO agent step ok tool=search latency=127ms
+2026-12-12 12:22:16 INFO agent step ok tool=search latency=150ms
+2026-12-12 12:22:22 INFO agent step ok tool=search latency=94ms
+2026-12-12 12:22:25 INFO agent step ok tool=search latency=211ms
+2026-12-12 12:22:46 INFO agent step ok tool=search latency=237ms
+2026-12-12 12:22:48 INFO agent step ok tool=search latency=111ms
+2026-12-12 12:23:00 INFO agent step ok tool=search latency=99ms
+2026-12-12 12:23:26 INFO agent step ok tool=search latency=187ms
+2026-12-12 12:23:40 INFO agent step ok tool=search latency=170ms
+2026-12-12 12:24:14 INFO agent step ok tool=search latency=157ms
+2026-12-12 12:24:33 INFO agent step ok tool=search latency=136ms
+2026-12-12 12:24:47 INFO agent step ok tool=search latency=182ms
+2026-12-12 12:25:10 INFO agent step ok tool=search latency=113ms
+2026-12-12 12:25:29 INFO agent step ok tool=search latency=134ms
+2026-12-12 12:25:30 INFO agent step ok tool=search latency=223ms
+2026-12-12 12:25:46 INFO agent step ok tool=search latency=137ms
+2026-12-12 12:25:51 INFO agent step ok tool=search latency=129ms
+2026-12-12 12:25:59 INFO agent step ok tool=search latency=97ms
+2026-12-12 12:26:22 INFO agent step ok tool=search latency=185ms
+2026-12-12 12:26:29 INFO agent step ok tool=search latency=155ms
+2026-12-12 12:26:41 INFO agent step ok tool=search latency=112ms
+2026-12-12 12:26:48 INFO agent step ok tool=search latency=220ms
+2026-12-12 12:27:17 INFO agent step ok tool=search latency=176ms
+2026-12-12 12:27:22 INFO agent step ok tool=search latency=138ms
+2026-12-12 12:27:27 INFO agent step ok tool=search latency=127ms
+2026-12-12 12:27:30 INFO agent step ok tool=search latency=80ms
+2026-12-12 12:27:43 INFO agent step ok tool=search latency=144ms
+2026-12-12 12:27:51 INFO agent step ok tool=search latency=151ms
+2026-12-12 12:28:09 INFO agent step ok tool=search latency=157ms
+2026-12-12 12:28:20 INFO agent step ok tool=search latency=202ms
+2026-12-12 12:28:31 INFO agent step ok tool=search latency=189ms
+2026-12-12 12:28:39 INFO agent step ok tool=search latency=101ms
+2026-12-12 12:28:42 INFO agent step ok tool=search latency=172ms
+2026-12-12 12:29:05 INFO agent step ok tool=search latency=224ms
+2026-12-12 12:29:50 INFO agent step ok tool=search latency=115ms
+2026-12-12 12:29:57 INFO agent step ok tool=search latency=163ms
+2026-12-12 12:30:00 INFO agent step ok tool=search latency=82ms
+2026-12-12 12:30:13 INFO agent step ok tool=search latency=98ms
+2026-12-12 12:30:16 INFO agent step ok tool=search latency=235ms
+2026-12-12 12:30:40 INFO agent step ok tool=search latency=229ms
+2026-12-12 12:30:41 INFO agent step ok tool=search latency=155ms
+2026-12-12 12:31:11 INFO agent step ok tool=search latency=195ms
+2026-12-12 12:31:13 INFO agent step ok tool=search latency=183ms
+2026-12-12 12:31:22 INFO agent step ok tool=search latency=119ms
+2026-12-12 12:31:54 INFO agent step ok tool=search latency=139ms
+2026-12-12 12:32:39 INFO agent step ok tool=search latency=235ms
+2026-12-12 12:32:42 INFO agent step ok tool=search latency=220ms
+2026-12-12 12:32:50 INFO agent step ok tool=search latency=103ms
+2026-12-12 12:32:50 INFO agent step ok tool=search latency=156ms
+2026-12-12 12:33:33 INFO agent step ok tool=search latency=100ms
+2026-12-12 12:33:35 INFO agent step ok tool=search latency=110ms
+2026-12-12 12:33:42 INFO agent step ok tool=search latency=109ms
+2026-12-12 12:33:47 INFO agent step ok tool=search latency=192ms
+2026-12-12 12:34:30 INFO agent step ok tool=search latency=199ms
+2026-12-12 12:34:30 INFO agent step ok tool=search latency=206ms
+2026-12-12 12:34:35 INFO agent step ok tool=search latency=94ms
+2026-12-12 12:34:52 INFO agent step ok tool=search latency=115ms
+2026-12-12 12:35:10 INFO agent step ok tool=search latency=162ms
+2026-12-12 12:35:10 INFO agent step ok tool=search latency=218ms
+2026-12-12 12:35:15 INFO agent step ok tool=search latency=207ms
+2026-12-12 12:35:29 INFO agent step ok tool=search latency=224ms
+2026-12-12 12:35:31 INFO agent step ok tool=search latency=155ms
+2026-12-12 12:35:38 INFO agent step ok tool=search latency=81ms
+2026-12-12 12:36:01 INFO agent step ok tool=search latency=236ms
+2026-12-12 12:36:11 INFO agent step ok tool=search latency=172ms
+2026-12-12 12:36:27 INFO agent step ok tool=search latency=187ms
+2026-12-12 12:36:30 ERROR upstream returned 503 tool=search
+2026-12-12 12:36:40 INFO agent step ok tool=search latency=87ms
+2026-12-12 12:36:43 INFO agent step ok tool=search latency=99ms
+2026-12-12 12:37:02 INFO agent step ok tool=search latency=134ms
+2026-12-12 12:37:31 INFO agent step ok tool=search latency=116ms
+2026-12-12 12:37:32 INFO agent step ok tool=search latency=203ms
+2026-12-12 12:37:45 INFO agent step ok tool=search latency=186ms
+2026-12-12 12:37:51 INFO agent step ok tool=search latency=104ms
+2026-12-12 12:38:06 INFO agent step ok tool=search latency=173ms
+2026-12-12 12:38:18 INFO agent step ok tool=search latency=191ms
+2026-12-12 12:38:21 INFO agent step ok tool=search latency=201ms
+2026-12-12 12:38:35 INFO agent step ok tool=search latency=133ms
+2026-12-12 12:38:49 INFO agent step ok tool=search latency=214ms
+2026-12-12 12:39:18 INFO agent step ok tool=search latency=170ms
+2026-12-12 12:39:25 INFO agent step ok tool=search latency=165ms
+2026-12-12 12:39:35 INFO agent step ok tool=search latency=93ms
+2026-12-12 12:39:52 INFO agent step ok tool=search latency=154ms
+2026-12-12 12:39:52 INFO agent step ok tool=search latency=206ms
+2026-12-12 12:40:21 INFO agent step ok tool=search latency=129ms
+2026-12-12 12:40:22 INFO agent step ok tool=search latency=132ms
+2026-12-12 12:40:41 INFO agent step ok tool=search latency=206ms
+2026-12-12 12:40:50 INFO agent step ok tool=search latency=110ms
+2026-12-12 12:40:55 INFO agent step ok tool=search latency=209ms
+2026-12-12 12:41:08 INFO agent step ok tool=search latency=230ms
+2026-12-12 12:41:25 INFO agent step ok tool=search latency=221ms
+2026-12-12 12:41:40 INFO agent step ok tool=search latency=102ms
+2026-12-12 12:41:50 INFO agent step ok tool=search latency=90ms
+2026-12-12 12:41:56 INFO agent step ok tool=search latency=183ms
+2026-12-12 12:42:02 INFO agent step ok tool=search latency=128ms
+2026-12-12 12:42:06 INFO agent step ok tool=search latency=81ms
+2026-12-12 12:42:25 INFO agent step ok tool=search latency=156ms
+2026-12-12 12:43:38 INFO agent step ok tool=search latency=95ms
+2026-12-12 12:43:39 INFO agent step ok tool=search latency=117ms
+2026-12-12 12:43:39 INFO agent step ok tool=search latency=176ms
+2026-12-12 12:43:40 INFO agent step ok tool=search latency=232ms
+2026-12-12 12:43:50 INFO agent step ok tool=search latency=208ms
+2026-12-12 12:43:58 INFO agent step ok tool=search latency=219ms
+2026-12-12 12:44:13 INFO agent step ok tool=search latency=90ms
+2026-12-12 12:44:40 INFO agent step ok tool=search latency=124ms
+2026-12-12 12:44:42 INFO agent step ok tool=search latency=197ms
+2026-12-12 12:45:23 INFO agent step ok tool=search latency=115ms
+2026-12-12 12:45:26 INFO agent step ok tool=search latency=105ms
+2026-12-12 12:45:55 INFO agent step ok tool=search latency=89ms
+2026-12-12 12:45:58 INFO agent step ok tool=search latency=83ms
+2026-12-12 12:46:01 INFO agent step ok tool=search latency=190ms
+2026-12-12 12:46:02 INFO agent step ok tool=search latency=161ms
+2026-12-12 12:46:11 INFO agent step ok tool=search latency=187ms
+2026-12-12 12:46:36 INFO agent step ok tool=search latency=228ms
+2026-12-12 12:46:55 INFO agent step ok tool=search latency=157ms
+2026-12-12 12:47:31 INFO agent step ok tool=search latency=225ms
+2026-12-12 12:47:33 INFO agent step ok tool=search latency=90ms
+2026-12-12 12:47:52 INFO agent step ok tool=search latency=110ms
+2026-12-12 12:48:00 INFO agent step ok tool=search latency=179ms
+2026-12-12 12:48:28 INFO agent step ok tool=search latency=97ms
+2026-12-12 12:48:30 INFO agent step ok tool=search latency=185ms
+2026-12-12 12:48:36 INFO agent step ok tool=search latency=183ms
+2026-12-12 12:48:38 INFO agent step ok tool=search latency=231ms
+2026-12-12 12:48:42 INFO agent step ok tool=search latency=119ms
+2026-12-12 12:49:13 INFO agent step ok tool=search latency=118ms
+2026-12-12 12:49:40 INFO agent step ok tool=search latency=83ms
+2026-12-12 12:49:41 INFO agent step ok tool=search latency=200ms
+2026-12-12 12:50:13 INFO agent step ok tool=search latency=111ms
+2026-12-12 12:50:43 INFO agent step ok tool=search latency=111ms
+2026-12-12 12:50:54 INFO agent step ok tool=search latency=102ms
+2026-12-12 12:51:15 INFO agent step ok tool=search latency=195ms
+2026-12-12 12:51:17 INFO agent step ok tool=search latency=225ms
+2026-12-12 12:51:46 INFO agent step ok tool=search latency=127ms
+2026-12-12 12:52:18 INFO agent step ok tool=search latency=240ms
+2026-12-12 12:52:29 INFO agent step ok tool=search latency=145ms
+2026-12-12 12:52:35 INFO agent step ok tool=search latency=207ms
+2026-12-12 12:52:46 INFO agent step ok tool=search latency=101ms
+2026-12-12 12:52:49 INFO agent step ok tool=search latency=117ms
+2026-12-12 12:53:00 INFO agent step ok tool=search latency=238ms
+2026-12-12 12:53:00 INFO agent step ok tool=search latency=95ms
+2026-12-12 12:53:30 ERROR upstream returned 503 tool=search
+2026-12-12 12:53:45 INFO agent step ok tool=search latency=88ms
+2026-12-12 12:54:10 INFO agent step ok tool=search latency=204ms
+2026-12-12 12:54:19 INFO agent step ok tool=search latency=233ms
+2026-12-12 12:54:20 INFO agent step ok tool=search latency=174ms
+2026-12-12 12:54:36 INFO agent step ok tool=search latency=192ms
+2026-12-12 12:54:38 INFO agent step ok tool=search latency=95ms
+2026-12-12 12:55:09 INFO agent step ok tool=search latency=109ms
+2026-12-12 12:55:23 INFO agent step ok tool=search latency=121ms
+2026-12-12 12:55:30 INFO agent step ok tool=search latency=178ms
+2026-12-12 12:55:40 INFO agent step ok tool=search latency=186ms
+2026-12-12 12:56:17 INFO agent step ok tool=search latency=225ms
+2026-12-12 12:56:17 INFO agent step ok tool=search latency=95ms
+2026-12-12 12:56:21 INFO agent step ok tool=search latency=154ms
+2026-12-12 12:56:21 INFO agent step ok tool=search latency=235ms
+2026-12-12 12:56:39 INFO agent step ok tool=search latency=233ms
+2026-12-12 12:56:46 INFO agent step ok tool=search latency=83ms
+2026-12-12 12:57:24 INFO agent step ok tool=search latency=179ms
+2026-12-12 12:57:37 INFO agent step ok tool=search latency=189ms
+2026-12-12 12:57:38 INFO agent step ok tool=search latency=139ms
+2026-12-12 12:57:43 INFO agent step ok tool=search latency=176ms
+2026-12-12 12:57:56 INFO agent step ok tool=search latency=143ms
+2026-12-12 12:58:10 INFO agent step ok tool=search latency=230ms
+2026-12-12 12:58:17 INFO agent step ok tool=search latency=188ms
+2026-12-12 12:58:20 INFO agent step ok tool=search latency=147ms
+2026-12-12 12:58:44 INFO agent step ok tool=search latency=80ms
+2026-12-12 12:58:58 INFO agent step ok tool=search latency=90ms
+2026-12-12 12:59:09 INFO agent step ok tool=search latency=150ms
+2026-12-12 12:59:43 INFO agent step ok tool=search latency=207ms
+2026-12-12 12:59:51 INFO agent step ok tool=search latency=226ms
+2026-12-12 12:59:54 INFO agent step ok tool=search latency=220ms
