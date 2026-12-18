@@ -146,9 +146,9 @@ Put `.agent-reliability.json` in the folder you scan, or pass `--config`. Everyt
 ## Honest limits
 
 - **It reads text, not behavior.** It does not run your agent, test a server, or prove anything is reliable. A clean report means these six checks found nothing, not that the agent is safe.
-- **The retry check is a heuristic.** It sees hand-written loops only. Retries inside a library (tenacity, p-retry, an HTTP client's own retry setting), recursive retries and callback-style retries are not seen. The JavaScript side uses patterns, not a parser, so unusual formatting can be missed or misread. A loop that looks like a retry but is not will be flagged.
+- **The retry check is a heuristic.** It sees hand-written loops only. Retries inside a library (tenacity, p-retry, an HTTP client's own retry setting), recursive retries and callback-style retries are not seen. The JavaScript side uses patterns, not a parser, so unusual formatting can be missed or misread, and it only treats a loop as a retry when it counts attempts (a name like `attempt` or `retries`, a fixed number of tries) or runs forever. Python `for ... in range(len(items))` loops are treated as walking items, not retrying. A loop that looks like a retry but is not will be flagged.
 - **retry-storm is not what this scans with.** retry-storm is a JavaScript runtime library plus a simulator, not a scanner. The retry check here is new code that borrows its ideas (backoff, jitter, a limit).
-- **The secrets check is pattern matching.** It has no entropy scoring, does not read git history (only the files at the checkout), and misses encoded or split secrets. It is not a replacement for a dedicated scanner such as gitleaks or trufflehog. Placeholders like `changeme` and `${VAR}` are skipped on purpose. A 17-digit run that contains a card number plus one extra digit is not recognized as a card.
+- **The secrets check is pattern matching.** It has no entropy scoring, does not read git history (only the files at the checkout), and misses encoded or split secrets. It is not a replacement for a dedicated scanner such as gitleaks or trufflehog. Placeholders like `changeme` and `${VAR}` are skipped on purpose. Card numbers are only recognized at 15 digits (Amex) or 16 digits (Visa, Mastercard, Discover, JCB) with a valid check digit, so a long number in a JSON file is not mistaken for one, and a card number with extra digits stuck to it is not recognized.
 - **Only the listed MCP file names are read**, and only the layouts mcp-config-audit knows (`mcpServers`, `servers`, `mcp.servers`, `projects.*.mcpServers`).
 - **env** sees literal names only. `os.environ[name]` with a variable name, or a variable read in another language, is not seen. With no example file found, every variable the code reads is reported.
 - **schema "breaking" is a heuristic.** The tool cannot know what your code depends on. You must supply two samples of the same data.
@@ -176,7 +176,7 @@ Four of the checks are copies of the author's own small tools, vendored so that 
 python -m unittest discover -s tests -t .
 ```
 
-69 tests. Token-shaped strings in the tests are built at run time, so no token-like text sits in this repo.
+75 tests. Token-shaped strings in the tests are built at run time, so no token-like text sits in this repo.
 
 ## License
 

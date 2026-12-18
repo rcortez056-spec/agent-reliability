@@ -115,6 +115,16 @@ def f(items):
             log(i)
 """), [])
 
+    def test_range_of_len_walks_items_not_attempts(self):
+        self.assertEqual(py("""
+def f(items):
+    for i in range(len(items)):
+        try:
+            return handle(items[i])
+        except Exception:
+            pass
+"""), [])
+
     def test_handler_that_raises_is_not_a_retry(self):
         self.assertEqual(py("""
 def f():
@@ -165,6 +175,18 @@ async function k(){ for(let i=0;i<5;i++){ try { return await call(); } catch(e){
         self.assertEqual(js("""
 async function k(){ for(let i=0;i<5;i++){ try { return await call(); } catch(e){ throw e; } } }
 """), [])
+
+    def test_loop_over_items_is_not_a_retry(self):
+        self.assertEqual(js("""
+function f(forms){ for (let index = 0; index < forms.length; index++) { try { const d = parse(forms[index]); if (d) return d; } catch (e) { log(e); } } }
+function g(q){ while (q.length) { try { return run(q.pop()); } catch (e) { log(e); } } }
+"""), [])
+
+    def test_attempt_counting_loops_are_retries(self):
+        self.assertEqual(js("""
+async function a(){ for (let attempt = 0; attempt < max; attempt++) { try { return await call(); } catch (e) { } } }
+async function b(){ let tries = 0; while (tries < 5) { tries++; try { return await call(); } catch (e) { } } }
+"""), ["RTY001", "RTY001"])
 
     def test_strings_and_comments_do_not_count(self):
         self.assertEqual(js("""
