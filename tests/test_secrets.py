@@ -52,6 +52,21 @@ class Detectors(unittest.TestCase):
         self.assertEqual(ids("an assignment like `token = get_token()` is code"), [])
         self.assertEqual(ids("password: hunter2hunter2"), ["secret-assignment"])
 
+    def test_urls_assigned_to_secret_named_variables_are_not_secrets(self):
+        self.assertEqual(ids('static TOKEN_URL = "https://auth.example.com/oauth/token";'), [])
+        self.assertEqual(ids('export const API_KEY_URL = "https://ai.example.com/keys";'), [])
+
+    def test_prefixed_placeholders(self):
+        self.assertEqual(ids("PRIVATE_KEY=0xyour_private_key_here_please"), [])
+        self.assertEqual(ids("api_key=paste_key_here"), [])
+        self.assertEqual(ids("PRIVATE_KEY=0x4f3a9c8e1b7d2a65"), ["secret-assignment"])
+
+    def test_long_numbers_are_not_cards_unless_they_look_like_cards(self):
+        self.assertEqual(ids('{"id": 4111111111111}'), [])  # 13 digits, passes the check digit by chance
+        self.assertEqual(ids("x 3111111111111111 y"), [])  # 16 digits, no issuer starts with 31
+        self.assertEqual(ids("amex 378282246310005 end"), ["credit-card"])
+        self.assertEqual(ids("mc 5555555555554444 end"), ["credit-card"])
+
     def test_card_ssn_phone_email(self):
         self.assertEqual(ids("card 4111 1111 1111 1111 end"), ["credit-card"])
         self.assertEqual(ids("card 4111 1111 1111 1112 end"), [])

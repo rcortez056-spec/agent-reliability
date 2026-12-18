@@ -33,8 +33,11 @@ _PLACEHOLDER = re.compile(
 )
 
 
+_PLACEHOLDER_ANYWHERE = re.compile(r"your[_-]|[_-]here$|changeme|placeholder", re.IGNORECASE)
+
+
 def is_placeholder(value):
-    return bool(_PLACEHOLDER.match(value))
+    return bool(_PLACEHOLDER.match(value) or _PLACEHOLDER_ANYWHERE.search(value))
 
 
 def luhn_ok(digits):
@@ -57,6 +60,8 @@ def _accept_not_placeholder(value):
 def _accept_assignment(value):
     if is_placeholder(value) or re.search(r"[^A-Za-z]", value) is None:
         return False
+    if re.match(r"^(?:https?|wss?|ftp)://", value, re.IGNORECASE):
+        return False  # a URL assigned to TOKEN_URL or API_KEY_URL is an address, not a secret
     if re.match(r"^[A-Za-z_][\w.]*\(", value):
         return False  # a function call, like get_token(), is code, not a secret
     # lowercase words joined by - _ or . look like a name or slug, not a secret
@@ -68,13 +73,26 @@ def _accept_ssn(value):
     return a not in ("000", "666") and a[0] != "9" and value[4:6] != "00" and value[7:] != "0000"
 
 
+def _issuer_ok(digits):
+    """15 digits starting 34 or 37 (Amex), or 16 digits for Visa, Mastercard, Discover, JCB."""
+    if len(digits) == 15:
+        return digits[:2] in ("34", "37")
+    if len(digits) == 16:
+        two, four = int(digits[:2]), int(digits[:4])
+        return (
+            digits[0] == "4"
+            or 51 <= two <= 55
+            or 2221 <= four <= 2720
+            or digits[:4] == "6011"
+            or digits[:2] == "65"
+            or 3528 <= four <= 3589
+        )
+    return False
+
+
 def _accept_card(value):
     digits = re.sub(r"[ -]", "", value)
-    if len(digits) < 13 or len(digits) > 19:
-        return False
-    if digits[0] not in "3456":
-        return False
-    return luhn_ok(digits)
+    return _issuer_ok(digits) and luhn_ok(digits)
 
 
 # (id, label, severity, regex, uses_prefix_group, accept function or None)

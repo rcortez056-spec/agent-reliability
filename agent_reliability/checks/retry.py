@@ -48,12 +48,18 @@ def _nearest_loop(parents, node):
 
 
 def _is_range_for(loop):
-    return (
+    if not (
         isinstance(loop, (ast.For, ast.AsyncFor))
         and isinstance(loop.iter, ast.Call)
         and isinstance(loop.iter.func, ast.Name)
         and loop.iter.func.id in ("range", "xrange")
-    )
+    ):
+        return False
+    # range(len(items)) walks items, it does not count attempts
+    for node in ast.walk(loop.iter):
+        if isinstance(node, ast.Call) and getattr(node.func, "id", "") == "len":
+            return False
+    return True
 
 
 def _leaves(handler):
@@ -201,8 +207,24 @@ _JS_LOOP = re.compile(
     r"\b(?P<head>while\s*\(\s*(?:true|1)\s*\)|for\s*\(\s*;\s*;\s*\)"
     r"|for\s*\([^;{}]*;[^;{}]*;[^;{}]*\)|while\s*\([^{};]*\))\s*\{"
 )
+_JS_RETRYISH = re.compile(r"attempt|retr(?:y|ies)|tries|\btry\b|backoff", re.IGNORECASE)
 _JS_GIVE_UP = re.compile(r"\bif\s*\([^)]*[<>]=?[^)]*\)\s*\{?\s*(?:throw|break|return)\b")
 _JS_SLEEP = re.compile(r"\b(?:setTimeout|sleep|delay|wait)\s*\(([^;]*)", re.S)
+
+
+def _js_counts_attempts(head):
+    """A counted loop is a retry loop only if it counts attempts, not items.
+
+    `for (i = 0; i < 3; i++)` and `while (attempt < max)` count attempts. `i < items.length`
+    walks items, and a bare `while (queue.length)` is not about retries.
+    """
+    if _JS_RETRYISH.search(head):
+        return True
+    bound = re.search(r"[<>]=?\s*([^;)]+)", head)
+    if head.startswith("for") and bound:
+        rhs = bound.group(1).strip()
+        return bool(re.match(r"^\d+$", rhs))
+    return False
 
 
 def check_js(text, relpath):
@@ -226,6 +248,8 @@ def check_js(text, relpath):
         line = clean.count("\n", 0, match.start()) + 1
         head = match.group("head")
         unbounded = bool(re.match(r"while\s*\(\s*(?:true|1)\s*\)|for\s*\(\s*;\s*;\s*\)", head))
+        if not unbounded and not _js_counts_attempts(head):
+            continue
         sleeps = _JS_SLEEP.findall(body)
         if not sleeps:
             findings.append(Finding("retry", "RTY001", "high", relpath, line,
