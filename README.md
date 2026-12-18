@@ -176,7 +176,7 @@ Four of the checks are copies of the author's own small tools, vendored so that 
 python -m unittest discover -s tests -t .
 ```
 
-68 tests. Token-shaped strings in the tests are built at run time, so no token-like text sits in this repo.
+69 tests. Token-shaped strings in the tests are built at run time, so no token-like text sits in this repo.
 
 ## License
 

@@ -48,6 +48,10 @@ class Detectors(unittest.TestCase):
         self.assertEqual(ids("secret_name=webhook-secret"), [])
         self.assertEqual(ids("token_field=authorization"), [])
 
+    def test_function_calls_are_not_secrets_even_in_prose(self):
+        self.assertEqual(ids("an assignment like `token = get_token()` is code"), [])
+        self.assertEqual(ids("password: hunter2hunter2"), ["secret-assignment"])
+
     def test_card_ssn_phone_email(self):
         self.assertEqual(ids("card 4111 1111 1111 1111 end"), ["credit-card"])
         self.assertEqual(ids("card 4111 1111 1111 1112 end"), [])

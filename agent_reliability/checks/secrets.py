@@ -57,6 +57,8 @@ def _accept_not_placeholder(value):
 def _accept_assignment(value):
     if is_placeholder(value) or re.search(r"[^A-Za-z]", value) is None:
         return False
+    if re.match(r"^[A-Za-z_][\w.]*\(", value):
+        return False  # a function call, like get_token(), is code, not a secret
     # lowercase words joined by - _ or . look like a name or slug, not a secret
     return re.match(r"^[a-z]+(?:[-_.][a-z]+)+$", value) is None
 
